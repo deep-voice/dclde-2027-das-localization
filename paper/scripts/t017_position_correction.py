@@ -21,7 +21,9 @@ Steps
 With --leave-window-out, the own-cluster correction also excludes every call from the held-out
 call's window (a stricter test against any window-specific artifact).
 
-Usage: python paper/scripts/t017_position_correction.py <samples_dir> <out_prefix> [--leave-window-out]
+Usage: python paper/scripts/t017_position_correction.py <samples_dir> <out_prefix> [--leave-window-out] [--links <csv>]
+
+With --links, South-only annotated calls linked to a North-only call (T-024) count as two-cable calls.
 """
 import sys
 from pathlib import Path
@@ -36,17 +38,21 @@ from t005_step2d_two_cable import dense_for_call, rsig, sep, smooth, solve_set, 
 from dclde_localization.physics.dense_picks import PickerConfig
 from dclde_localization.physics.geometry import load_cables
 from dclde_localization.physics.picks import load_picks
+from t024_build_links import apply_links  # noqa: E402
 
 GROSS_MS = 500.0
 CLUSTER_M = 1000.0
 CONTROL_MIN_KM = 3.0
 MIN_COVER = 30  # stations
 REPO = Path(__file__).resolve().parents[2]
+LINKS = None  # --links <csv>: cross-cable links from t024_build_links.py
 
 
 def collect(samples: Path, cfg=PickerConfig()):
     cables = load_cables(REPO / "fixtures")
     picks = load_picks(REPO / "fixtures/das_calls.csv.gz")
+    if LINKS:
+        picks = apply_links(picks, LINKS)
     calls, dropped = [], []
     for north in sorted(samples.rglob("Denoised_SNR_North_*.nc")):
         south = north.with_name(north.name.replace("North", "South"))
@@ -205,4 +211,6 @@ def main(samples: Path, out_prefix: str, leave_window_out: bool = False):
 
 
 if __name__ == "__main__":
+    if "--links" in sys.argv:
+        LINKS = sys.argv[sys.argv.index("--links") + 1]
     main(Path(sys.argv[1]), sys.argv[2], "--leave-window-out" in sys.argv[3:])

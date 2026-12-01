@@ -1,0 +1,10 @@
+C:\Users\amitg\OneDrive\Documents\GitHub\dclde-2027-das-localization\paper\scripts\t017_position_correction.py:123: RuntimeWarning: All-NaN slice encountered
+  return np.nanmedian(np.vstack(vals), axis=0)
+two-cable calls kept: 137; dropped: 2 ({'gross misfit': 1, 'unsolved/ambiguous': 1})
+clusters: 18; sizes: [29, 27, 26, 15, 14, 8, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]
+
+held-out calls scored: 121 (in clusters of >= 2)
+own cluster: north smooth 84.5 -> 40.5 ms (lower in 107/121); total 100.0 -> 59.3 ms; south smooth 80.6 -> 39.3 ms (lower in 115/121); total 101.0 -> 58.9 ms
+   re-solve with corrected times: sigma 112.6 -> 73.2 ms (n=121), position shift median 186 m
+control (other cluster >= 3 km): north smooth 75.4 -> 87.5 ms (lower in 41/118); total 91.3 -> 102.5 ms; south smooth 85.4 -> 114.8 ms (lower in 21/94); total 103.6 -> 134.9 ms
+   re-solve with corrected times: sigma 112.5 -> 124.0 ms (n=118), position shift median 65 m

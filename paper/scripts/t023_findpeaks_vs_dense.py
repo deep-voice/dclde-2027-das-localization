@@ -19,7 +19,7 @@ For every call annotated on both cables in the window pairs on disk:
 5. Two-cable solves (ConstantC 1480, z = -30 m): find_peaks stations, dense stations, and both
    restricted to their common stations. Residual sigma (total and smooth) and position offsets.
 
-Usage: python paper/scripts/t023_findpeaks_vs_dense.py <samples_dir> <out_prefix>
+Usage: python paper/scripts/t023_findpeaks_vs_dense.py <samples_dir> <out_prefix> [--links <csv>]
 """
 import sys
 from pathlib import Path
@@ -35,11 +35,13 @@ from t005_step2d_two_cable import dense_for_call, rsig, sep, smooth, solve_set, 
 from dclde_localization.physics.dense_picks import PickerConfig
 from dclde_localization.physics.geometry import load_cables
 from dclde_localization.physics.picks import load_picks
+from t024_build_links import apply_links  # noqa: E402
 
 IPI_S = 3.0
 TH_DB = {"North": 4.0, "South": 5.0}
 MIN_STATIONS = 30
 REPO = Path(__file__).resolve().parents[2]
+LINKS = None  # --links <csv>: cross-cable links from t024_build_links.py
 
 
 def fp_rows(ds, band, i0, i1, cable):
@@ -118,6 +120,8 @@ def solve_pair(cables, dn, ds_):
 def main(samples: Path, out_prefix: str, cfg=PickerConfig()):
     cables = load_cables(REPO / "fixtures")
     picks = load_picks(REPO / "fixtures/das_calls.csv.gz")
+    if LINKS:
+        picks = apply_links(picks, LINKS)
     rows = []
     for north in sorted(samples.rglob("Denoised_SNR_North_*.nc")):
         south = north.with_name(north.name.replace("North", "South"))
@@ -212,4 +216,6 @@ def summarize(df):
 
 
 if __name__ == "__main__":
+    if "--links" in sys.argv:
+        LINKS = sys.argv[sys.argv.index("--links") + 1]
     main(Path(sys.argv[1]), sys.argv[2])

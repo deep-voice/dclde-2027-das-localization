@@ -1,0 +1,58 @@
+2021-11-04_02_00_02: 8 two-cable calls
+2021-11-03_22_09_02: 5 two-cable calls
+2021-11-03_22_09_52: 3 two-cable calls
+2021-11-03_22_10_42: 3 two-cable calls
+2021-11-03_22_11_32: 3 two-cable calls
+2021-11-03_22_12_22: 2 two-cable calls
+2021-11-03_22_14_02: 1 two-cable calls
+2021-11-03_22_14_52: 3 two-cable calls
+2021-11-03_22_15_42: 2 two-cable calls
+2021-11-03_22_16_32: 3 two-cable calls
+2021-11-03_22_17_22: 3 two-cable calls
+2021-11-03_22_18_12: 3 two-cable calls
+2021-11-04_16_06_02: 4 two-cable calls
+2021-11-04_16_06_52: 3 two-cable calls
+2021-11-04_16_07_42: 3 two-cable calls
+2021-11-04_16_08_32: 2 two-cable calls
+2021-11-04_16_11_02: 3 two-cable calls
+2021-11-04_16_11_52: 5 two-cable calls
+2021-11-04_16_12_42: 4 two-cable calls
+2021-11-04_16_13_32: 6 two-cable calls
+2021-11-04_16_14_22: 3 two-cable calls
+2021-11-04_16_15_12: 3 two-cable calls
+2021-11-04_08_00_02: 6 two-cable calls
+2021-11-04_08_00_52: 5 two-cable calls
+2021-11-04_08_01_42: 6 two-cable calls
+2021-11-04_08_02_32: 5 two-cable calls
+2021-11-04_08_03_22: 2 two-cable calls
+2021-11-04_08_04_12: 4 two-cable calls
+2021-11-04_08_05_02: 3 two-cable calls
+2021-11-04_08_05_52: 5 two-cable calls
+2021-11-04_08_06_42: 6 two-cable calls
+2021-11-04_08_07_32: 5 two-cable calls
+2021-11-04_08_08_22: 6 two-cable calls
+2021-11-04_08_09_12: 8 two-cable calls
+2021-11-04_12_00_02: 3 two-cable calls
+
+calls: 139 (HF 81, LF 58)
+
+[north] medians
+  stations: grid 344, dense kept 311, find_peaks 296, common 281
+  per-channel find_peaks coverage 0.81
+  annotation picks on a find_peaks peak: 0.08 (mean 0.10)
+  neighbour noise (51 m; correlated by the ~46 m SNR blur), common stations: dense 14.7 ms, find_peaks 13.1 ms (dense lower in 41/139)
+  fp - dense: median offset 18.6 ms, robust sigma 37.4 ms
+
+[south] medians
+  stations: grid 441, dense kept 375, find_peaks 355, common 337
+  per-channel find_peaks coverage 0.73
+  annotation picks on a find_peaks peak: 0.08 (mean 0.12)
+  neighbour noise (51 m; correlated by the ~46 m SNR blur), common stations: dense 15.8 ms, find_peaks 15.7 ms (dense lower in 33/139)
+  fp - dense: median offset 8.8 ms, robust sigma 30.6 ms
+solve dense        : n=137  sigma 113.8 ms, smooth 85.1 ms, rough 28.8 ms, N-S offset median +27.6 ms (|.| 59.3)
+solve fp           : n=137  sigma 135.9 ms, smooth 104.8 ms, rough 23.6 ms, N-S offset median +42.8 ms (|.| 79.9)
+solve dense_common : n=136  sigma 106.6 ms, smooth 80.0 ms, rough 26.4 ms, N-S offset median +27.3 ms (|.| 56.5)
+solve fp_common    : n=137  sigma 127.5 ms, smooth 99.7 ms, rough 23.4 ms, N-S offset median +37.9 ms (|.| 81.1)
+common stations: dense rough lower in 22/136, dense total sigma lower in 122/136
+pos_diff_m: median 109 m, 90th pct 538 m (n=136)
+common_pos_diff_m: median 74 m, 90th pct 513 m (n=136)

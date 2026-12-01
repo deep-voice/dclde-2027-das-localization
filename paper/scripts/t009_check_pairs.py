@@ -35,7 +35,7 @@ def solve_calls(cables, picks, nc, sc):
     if sol is None:
         return None
     r = np.concatenate(res)
-    return {"x": sol.best.x, "y": sol.best.y, "sigma_ms": rsig(r) * 1e3, "sep_m": sep(sol),
+    return {"x": sol.best.x, "y": sol.best.y, "t0_s": sol.best.t0, "sigma_ms": rsig(r) * 1e3, "sep_m": sep(sol),
             "ns_offset_ms": float(np.median(res[0]) - np.median(res[1])) * 1e3}
 
 
