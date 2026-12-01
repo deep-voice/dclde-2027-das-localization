@@ -1,0 +1,89 @@
+Batch 1: 176 associations (97 two-cable, 79 one-cable)
+  kind          status    
+  pair          cross_pair    15
+                none          10
+                one_side      43
+                same_call     29
+  single_north  matched       16
+                none          27
+  single_south  matched        8
+                none          28
+  cross_pair, annotated cables of the North / South call: {'north / south': 9, 'north+south / south': 4, 'north+south / north+south': 1, 'north / north+south': 1}
+  north: annotated calls on this cable 98, claimed by an association 89, by > 1 0; associations matched 89/140; median hit 0.95, assoc - annotation +1 ms
+  south: annotated calls on this cable 89, claimed by an association 66, by > 1 0; associations matched 66/133; median hit 0.96, assoc - annotation +0 ms
+  two-cable annotated calls: 40; claimed on both cables 34; as one baseline two-cable call 29
+
+Batch 2: 223 associations (56 two-cable, 167 one-cable)
+  kind          status    
+  pair          cross_pair     2
+                none          22
+                one_side       5
+                same_call     27
+  single_north  matched        4
+                none          56
+  single_south  matched       12
+                none          95
+  cross_pair, annotated cables of the North / South call: {'north / south': 2}
+  north: annotated calls on this cable 43, claimed by an association 34, by > 1 0; associations matched 34/116; median hit 0.95, assoc - annotation +8 ms
+  south: annotated calls on this cable 59, claimed by an association 45, by > 1 0; associations matched 45/163; median hit 0.87, assoc - annotation +17 ms
+  two-cable annotated calls: 29; claimed on both cables 27; as one baseline two-cable call 27
+
+Batch 3: 253 associations (96 two-cable, 157 one-cable)
+  kind          status    
+  pair          cross_pair    20
+                none          20
+                one_side      36
+                same_call     20
+  single_north  matched        7
+                none          69
+  single_south  matched       23
+                none          58
+  cross_pair, annotated cables of the North / South call: {'north / south': 20}
+  north: annotated calls on this cable 66, claimed by an association 55, by > 1 0; associations matched 55/172; median hit 0.92, assoc - annotation +5 ms
+  south: annotated calls on this cable 116, claimed by an association 91, by > 1 0; associations matched 91/177; median hit 0.91, assoc - annotation +1 ms
+  two-cable annotated calls: 27; claimed on both cables 21; as one baseline two-cable call 20
+
+Batch 4: 254 associations (74 two-cable, 180 one-cable)
+  kind          status    
+  pair          cross_pair     7
+                none          18
+                one_side      20
+                same_call     29
+  single_north  matched       17
+                none          88
+  single_south  matched       26
+                none          49
+  cross_pair, annotated cables of the North / South call: {'north / south': 7}
+  north: annotated calls on this cable 68, claimed by an association 54, by > 1 0; associations matched 54/179; median hit 0.90, assoc - annotation +2 ms
+  south: annotated calls on this cable 134, claimed by an association 81, by > 1 0; associations matched 81/149; median hit 0.91, assoc - annotation +1 ms
+  two-cable annotated calls: 54; claimed on both cables 37; as one baseline two-cable call 29
+
+Batch 5: 182 associations (40 two-cable, 142 one-cable)
+  kind          status    
+  pair          cross_pair    13
+                none           7
+                one_side      12
+                same_call      8
+  single_north  matched       13
+                none          47
+  single_south  matched       24
+                none          58
+  cross_pair, annotated cables of the North / South call: {'north / south': 13}
+  north: annotated calls on this cable 47, claimed by an association 38, by > 1 0; associations matched 38/100; median hit 0.96, assoc - annotation +1 ms
+  south: annotated calls on this cable 74, claimed by an association 53, by > 1 0; associations matched 53/122; median hit 0.89, assoc - annotation +0 ms
+  two-cable annotated calls: 16; claimed on both cables 11; as one baseline two-cable call 8
+
+Batch all: 1088 associations (363 two-cable, 725 one-cable)
+  kind          status    
+  pair          cross_pair     57
+                none           77
+                one_side      116
+                same_call     113
+  single_north  matched        57
+                none          287
+  single_south  matched        93
+                none          288
+  cross_pair, annotated cables of the North / South call: {'north / south': 51, 'north+south / south': 4, 'north+south / north+south': 1, 'north / north+south': 1}
+  north: annotated calls on this cable 322, claimed by an association 270, by > 1 0; associations matched 270/707; median hit 0.93, assoc - annotation +2 ms
+  south: annotated calls on this cable 472, claimed by an association 336, by > 1 0; associations matched 336/744; median hit 0.92, assoc - annotation +1 ms
+  two-cable annotated calls: 166; claimed on both cables 130; as one baseline two-cable call 113
